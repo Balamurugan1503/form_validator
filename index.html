@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>University Application Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="form-container">
+<h2>Application Form</h2>
+<form action="#" method="post" enctype="multipart/form-data">
+<label for="name">Full Name *</label>
+<input type="text" id="name" name="name" required>
+<label for="dob">Date of Birth *</label>
+<input type="date" id="dob" name="dob" required>
+<label for="gender">Gender *</label>
+<select id="gender" name="gender" required>
+<option value="">--Select--</option>
+<option value="Female">Female</option>
+<option value="Male">Male</option>
+<option value="Other">Other</option>
+</select>
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="email"
+placeholder="example@mail.com" required>
+<label for="phone">Phone Number *</label>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{10}"
+placeholder="10-digit number" required>
+<label for="address">Permanent Address *</label>
+<textarea id="address" name="address" rows="3" required></textarea>
+<label for="program">Program Applying For *</label>
+<select id="program" name="program" required>
+<option value="">--Select--</option>
+<option value="Bachelor of Engineering">Bachelor of Engineering</option>
+<option value="Bachelor of Science">Bachelor of Science</option>
+<option value="Bachelor of Arts">Bachelor of Arts</option>
+<option value="MBA">MBA</option>
+</select>
+<label for="marks">High School Percentage / GPA *</label>
+<input type="number" id="marks" name="marks" min="0" max="100"
+step="0.01" required>
+<label for="document">Upload Documents (PDF/Image) *</label>
+<input type="file" id="document" name="document" accept=".pdf, .jpg, .jpeg,
+.png" required>
+<button type="submit" class="submit-btn">Submit Application</button>
+<div class="note">Ensure all details are correct before submitting.</div>
+</form>
+</div>
+</body>
+</html>
